@@ -1,0 +1,86 @@
+# E-Commerce Product Category Classification
+
+## 1. Project Overview
+
+This project uses Machine Learning and Natural Language Processing (NLP) to automatically classify e-commerce products into four categories based on their text descriptions.
+
+The system predicts whether a product belongs to:
+- Books
+- Clothing & Accessories
+- Electronics
+- Household
+
+The main goal is to help organize e-commerce products automatically, reducing the need for manual categorization.
+
+## 2. Dataset
+
+The project uses an e-commerce product dataset containing product categories and text descriptions.
+
+- Original records: 50,425
+- Records after cleaning: 27,802
+- Features: Product Category and Product Description
+- Target variable: Category
+
+Data cleaning involved:
+- Removing missing product descriptions.
+- Removing duplicate records.
+- Converting text to lowercase.
+- Removing punctuation and unnecessary special characters.
+- Normalizing extra whitespace.
+
+## 3. Technologies and Libraries
+
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Seaborn
+- Joblib
+- Jupyter Notebook
+
+## 4. Methodology
+
+The project followed these steps:
+
+1. Data loading and exploration.
+2. Data cleaning and preprocessing.
+3. Splitting the dataset into training (80%) and testing (20%) sets.
+4. Converting text descriptions into numerical features using TF-IDF.
+5. Training three machine learning models.
+6. Evaluating and comparing model performance.
+7. Saving the best-performing model.
+8. Testing predictions using new product descriptions.
+
+## 5. Models and Results
+
+Three machine learning algorithms were trained and evaluated:
+
+| Model | Accuracy |
+|---|---:|
+| Multinomial Naive Bayes | 93.6% |
+| Logistic Regression | 95.2% |
+| Linear Support Vector Machine (SVM) | 95.5% |
+
+Linear SVM achieved the highest accuracy of 95.5% and was selected as the best-performing model.
+
+## 6. Model Testing
+
+The saved model was tested using new product descriptions.
+
+Example predictions:
+
+| Product Description | Predicted Category |
+|---|---|
+| Samsung Galaxy smartphone with 128GB storage | Electronics |
+| A beautiful cotton dress for women | Clothing & Accessories |
+| A collection of educational books | Books |
+
+All three demonstration examples were classified correctly.
+
+## 7. Project Structure
+
+```text
+Ecommerce_Product_Classification/
+├── data/
+│   ├── raw
