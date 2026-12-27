@@ -1,0 +1,30 @@
+Dataset: E-Commerce Text Classification Dataset
+================================================
+
+Source  : Kaggle
+URL     : https://www.kaggle.com/datasets/saurabhshahane/ecommerce-text-classification
+
+Description
+-----------
+This dataset contains product descriptions and their corresponding categories
+scraped from an e-commerce platform. It is commonly used for text classification
+and NLP tasks.
+
+Columns
+-------
+- Category : The product category label (Household, Books, Electronics,
+             Clothing & Accessories)
+- Text     : The product title and description combined into a single text field
+
+Statistics (before cleaning)
+-----------------------------
+- Total records   : 50,425
+- Total columns   : 2
+- Missing values  : 1  (in the Text column)
+- Duplicate rows  : 22,622
+
+Statistics (after cleaning)
+----------------------------
+- Total records   : 27,802
+
+The dataset file (ecommerceDataset.csv) is included in the data/raw/ directory.

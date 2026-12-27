@@ -1,0 +1,12 @@
+Classification Report — Logistic Regression
+============================================================
+                        precision    recall  f1-score   support
+
+                 Books       0.96      0.94      0.95      1241
+Clothing & Accessories       0.98      0.97      0.97      1131
+           Electronics       0.95      0.92      0.93      1060
+             Household       0.94      0.97      0.95      2111
+
+              accuracy                           0.95      5543
+             macro avg       0.96      0.95      0.95      5543
+          weighted avg       0.95      0.95      0.95      5543
